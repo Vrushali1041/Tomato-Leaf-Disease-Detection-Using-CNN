@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tomato Disease Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Tomato Leaf Disease Detection</h1>
+        <p>Upload a tomato leaf image to detect disease and get the remedy.</p>
+
+        <form action="/predict" method="post" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".jpg,.jpeg,.png" required>
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if filename %}
+        <div class="result">
+            <h2>Result:</h2>
+            <img src="{{ url_for('static', filename='uploads/' + filename) }}" alt="Uploaded Leaf">
+            <p><strong>Predicted Disease:</strong> {{ prediction }}</p>
+            <p><strong>Remedy:</strong> {{ remedy }}</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+/* Tomato Leaf Disease Detection — Style.css */
+
+/* General page layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f9f9f9, #e8f5e9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Centered container */
+.container {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 420px;
+    text-align: center;
+}
+
+/* Title */
+.container h1 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+/* Paragraph text */
+.container p {
+    color: #555;
+    font-size: 15px;
+}
+
+/* Upload form */
+form {
+    margin-top: 20px;
+}
+
+/* File input */
+input[type="file"] {
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 6px;
+    width: 100%;
+}
+
+/* Predict button */
+button {
+    background-color: #43a047;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #2e7d32;
+}
+
+/* Result section */
+.result {
+    margin-top: 25px;
+    text-align: left;
+}
+
+.result h2 {
+    color: #2e7d32;
+}
+
+.result img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
